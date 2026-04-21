@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NeuralNet/NeuralNet.vcxproj" Id="d9dc4419-002c-4459-a307-32c23935df8a" />
+</Solution>
