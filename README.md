@@ -129,10 +129,3 @@ g++ -std=c++17 main.cpp matrix.cpp ops.cpp genetic_algo.cpp NerualNetwork.cpp -o
 
 Pull requests are welcome.
 
----
-
-## 📜 License
-
-MIT License
-
----
